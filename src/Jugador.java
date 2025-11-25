@@ -1,0 +1,47 @@
+public class Jugador {
+    private int id;
+    private String nombre;
+    private String posicion;
+    private String rendimiento;
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public String getPosicion() {
+        return posicion;
+    }
+
+    public void setPosicion(String posicion) {
+        this.posicion = posicion;
+    }
+
+    public String getRendimiento() {
+        return rendimiento;
+    }
+
+    public void setRendimiento(String rendimiento) {
+        this.rendimiento = rendimiento;
+    }
+
+    @Override
+    public String toString() {
+        return "Jugador{" +
+                "Id=" + id +
+                "Nombre='" + nombre +
+                "Posicion='" + posicion +
+                "Rendimiento='" + rendimiento ;
+    }
+}
